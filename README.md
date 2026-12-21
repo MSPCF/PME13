@@ -92,7 +92,7 @@ If you use this code or data, please cite the preprint:
 
 Arauz-Garofalo, G., Ciordia, S., Gonzalez de Peredo, A., et al. *A generalizable normalization framework to decouple protocol and instrument effects: Application to high-sensitivity proteomics multicentric study (PME13).* bioRxiv (2026). https://doi.org/10.64898/2026.08.16.744113
 
-The full author list is available in [`CITATION.cff`](CITATION.cff). The citation will be updated when the peer-reviewed article is published in *Analytical Chemistry*.
+The full author list is available in [`CITATION.cff`](CITATION.cff). The citation will be updated when the peer-reviewed article is published.
 
 ## License
 
