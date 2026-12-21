@@ -69,7 +69,7 @@ The input data are already intensity-normalized per file and filtered to protein
 | `figures/Fig1c.*` | UpSet plot of shared protein groups between DDA and DIA by taxonomy. |
 | `figures/Fig1d.*` | Global coefficient of variation (CV) of protein intensities by method and tier. |
 | `figures/Fig2.*` | Features per dataset colored by MS instrument across tiers and methods. |
-| `figures/Fig3a.*` | Recovery ratio (rho) of high sensitivity vs. reference signals per dataset. |
+| `figures/Fig3a.*` | Recovery ratio (rho) of high-sensitivity vs. reference signals per dataset. |
 | `figures/Fig3b.*` | Recovery ratio (rho) by MS instrument. |
 | `figures/Fig4a.*` | Coefficients and confidence intervals of the linear model for recovery. |
 | `figures/Fig4b-d.*` | Recovery by loading tier, reduction/alkylation, and DDM. |
