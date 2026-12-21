@@ -17,7 +17,6 @@ This repository contains the code and processed data used to reproduce the main 
 | `PME13_metadata.txt` | Tab-separated metadata describing the 1,680 acquired files (35 laboratories/datasets; DDA and DIA; 1,10,100 ng tiers; peptide and protein-level samples). |
 | `CITATION.cff` | Citation metadata for the repository and the linked preprint. |
 | `LICENSE`, `LICENSE-DATA.txt` | License terms for the analysis code (MIT) and processed data/metadata (CC BY 4.0). |
-| `.gitignore`, `.gitattributes` | Repository configuration. |
 
 ## Data availability
 
