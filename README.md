@@ -6,8 +6,6 @@
 [![PRIDE](https://img.shields.io/badge/PRIDE-PXD082645-blue.svg)](https://www.ebi.ac.uk/pride/archive/projects/PXD082645/public)
 [![Language](https://img.shields.io/badge/language-R-blue.svg)](#requirements)
 
-This repository contains the code and processed data used to reproduce the main and supplementary figures/tables of the PME13 multicentric proteomics study.
-
 This work is aligned with the goals of the [EuPA Standardization Initiative](https://eupa.org/eupa-initiatives/standardization/).
 
 ## Repository contents
