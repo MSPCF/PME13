@@ -1,6 +1,14 @@
 # PME13
 /Instructions
 
+# Extracted input data (extract PME13_CombinedTable.7z to this file)
+/PME13_CombinedTable.parquet
+
+# Generated analysis outputs
+/figures/
+/tables/
+Rplots.pdf
+
 # History files
 .Rhistory
 .Rapp.history
