@@ -68,12 +68,12 @@ The input data are already intensity-normalized per file and filtered to protein
 | `figures/Fig1b.*` | Contaminant/host/bacterial feature composition across tiers and methods. |
 | `figures/Fig1c.*` | UpSet plot of shared protein groups between DDA and DIA by taxonomy. |
 | `figures/Fig1d.*` | Global coefficient of variation (CV) of protein intensities by method and tier. |
-| `figures/Fig2.*` | Features (PSMs) per dataset colored by MS instrument across tiers and methods. |
+| `figures/Fig2.*` | Features per dataset colored by MS instrument across tiers and methods. |
 | `figures/Fig3a.*` | Recovery ratio (rho) of heat-stressed vs. reference signals per dataset. |
 | `figures/Fig3b.*` | Recovery ratio (rho) by MS instrument. |
 | `figures/Fig4a.*` | Coefficients and confidence intervals of the linear model for recovery. |
 | `figures/Fig4b-d.*` | Recovery by loading tier, reduction/alkylation, and DDM. |
-| `figures/FigS2a-b.*` | Contaminant PSMs per replicate for DDA and DIA acquisitions. |
+| `figures/FigS2a-b.*` | Contaminant features per replicate for DDA and DIA acquisitions. |
 | `figures/FigS3a-b.*` | Protein intensity CV per laboratory/dataset and tier for DDA and DIA. |
 | `figures/<METHOD>_<INSTRUMENT>/` | Per-instrument summary plots and tab-separated metadata/quantification tables. |
 | `tables/TableS2.txt` | Linear-model sensitivity analysis across recovery-validity thresholds (rho = 1, 1.2, 1.4, 1.6, and no cutoff). |
