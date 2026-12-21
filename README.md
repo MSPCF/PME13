@@ -6,8 +6,6 @@
 [![PRIDE](https://img.shields.io/badge/PRIDE-PXD082645-blue.svg)](https://www.ebi.ac.uk/pride/archive/projects/PXD082645/public)
 [![Language](https://img.shields.io/badge/language-R-blue.svg)](#requirements)
 
-This work is aligned with the goals of the [EuPA Standardization Initiative](https://eupa.org/eupa-initiatives/standardization/).
-
 ## Repository contents
 
 | Path | Description |
@@ -15,8 +13,6 @@ This work is aligned with the goals of the [EuPA Standardization Initiative](htt
 | `PME13_Analysis.R` | R script reproducing the figures and tables of the paper. |
 | `PME13_CombinedTable.7z` | Compressed combined MaxQuant (DDA) and DIA-NN (DIA) output table. Extract to `PME13_CombinedTable.parquet` before running the analysis. |
 | `PME13_metadata.txt` | Tab-separated metadata describing the 1,680 acquired files (35 laboratories/datasets; DDA and DIA; 1,10,100 ng tiers; peptide and protein-level samples). |
-| `CITATION.cff` | Citation metadata for the repository and the linked preprint. |
-| `LICENSE`, `LICENSE-DATA.txt` | License terms for the analysis code (MIT) and processed data/metadata (CC BY 4.0). |
 
 ## Data availability
 
@@ -92,6 +88,8 @@ If you use this code or data, please cite the preprint:
 Arauz-Garofalo, G., Ciordia, S., Gonzalez de Peredo, A., et al. *A generalizable normalization framework to decouple protocol and instrument effects: Application to high-sensitivity proteomics multicentric study (PME13).* bioRxiv (2026). https://doi.org/10.64898/2026.08.16.744113
 
 The full author list is available in [`CITATION.cff`](CITATION.cff). The citation will be updated when the peer-reviewed article is published.
+
+This work is aligned with the goals of the [EuPA Standardization Initiative](https://eupa.org/eupa-initiatives/standardization/).
 
 ## License
 
